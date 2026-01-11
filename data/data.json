@@ -1,0 +1,47 @@
+{
+  "pages": {
+    "ressemble": {
+      "titre": "Morphologie",
+      "intro": "Découvrez l'aspect physique unique des Firmicutes.",
+      "sections": [
+        {
+          "soustitre": "Structure Cellulaire",
+          "contenu": "Les Firmicutes possèdent une paroi cellulaire épaisse...",
+          "image": "cell.gif"
+        },
+        {
+          "soustitre": "Au Microscope",
+          "contenu": "On observe souvent des formes de bacilles...",
+          "image": "cell.gif"
+        }
+      ],
+      "final": "La morphologie des Firmicutes révèle leur capacité d'adaptation et leur diversité structurelle, essentielle à leur survie."
+    },
+    "vit": {
+      "titre": "Habitat et Vie",
+      "intro": "Où vivent ces micro-organismes ?",
+      "sections": [
+        {
+          "soustitre": "Environnement",
+          "contenu": "On les retrouve principalement dans...",
+          "image": "nature.gif"
+        }
+      ],
+      "final": "Leur habitat varié démontre la capacité des Firmicutes à coloniser des milieux extrêmes et à jouer un rôle clé dans l'écosystème."
+    },
+    "bonnes": {
+      "titre": "Utilité",
+      "intro": "Leur rôle dans la santé.",
+      "sections": [
+        {
+          "soustitre": "Probiotiques",
+          "contenu": "Certaines souches facilitent la digestion...",
+          "image": "utilite.gif"
+        }
+      ],
+      "final": "Les Firmicutes sont précieux pour la santé humaine, notamment grâce à leurs propriétés probiotiques et leur implication dans la digestion."
+    },
+    "origine": { "titre": "Origine", "intro": "...", "sections": [], "final": "L'origine des Firmicutes remonte à des temps anciens, témoignant de leur évolution remarquable." },
+    "trouve": { "titre": "Écosystème", "intro": "...", "sections": [], "final": "Les Firmicutes participent activement à l'équilibre des écosystèmes où ils se trouvent." }
+  }
+}
